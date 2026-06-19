@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+frontend/.env
+backend/.env
+admin/.env
+
+# Build folders
+dist/
+build/
+
+# Logs
+*.log
+
+# Vite
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
